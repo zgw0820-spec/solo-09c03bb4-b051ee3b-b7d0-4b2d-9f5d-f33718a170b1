@@ -1,0 +1,15 @@
+{
+  "read_quota": 10485760,
+  "manifest": [
+    {
+      "key": "inspection/daily-2026-12-06.tar.gz",
+      "size": 7800,
+      "sha256": "由 scripts/make_request.py 按 MinIO 实际内容生成；手工试跑时替换为真实摘要"
+    },
+    {
+      "key": "inspection/checksums.txt",
+      "size": 2700,
+      "sha256": "同上"
+    }
+  ]
+}
